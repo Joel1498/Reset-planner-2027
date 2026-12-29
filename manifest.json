@@ -1,0 +1,17 @@
+{
+  "name": "2027 Reset Planner",
+  "short_name": "Reset 2027",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101510",
+  "theme_color": "#101510",
+  "description": "Personal diet, gym, smoking and skin care planner for 2027",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
